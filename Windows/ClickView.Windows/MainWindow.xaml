@@ -1,0 +1,89 @@
+<Window x:Class="ClickView.Windows.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ClickView Preferences" Width="760" Height="620"
+        WindowStartupLocation="CenterScreen" ShowInTaskbar="True" ResizeMode="CanResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions><RowDefinition /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+        <TabControl Grid.Row="0">
+            <TabItem Header="Overview">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Display group position" FontSize="18" FontWeight="SemiBold" />
+                    <TextBlock Margin="0,8,0,8" Text="Position and size of the combined mouse and keyboard display." Foreground="Gray" />
+                    <TextBlock Text="Horizontal position" /><Slider x:Name="DisplayXSlider" Minimum="0" Maximum="1" ValueChanged="SliderChanged" />
+                    <TextBlock Margin="0,10,0,0" Text="Vertical position" /><Slider x:Name="DisplayYSlider" Minimum="0" Maximum="1" ValueChanged="SliderChanged" />
+                    <TextBlock Margin="0,10,0,0" Text="Overlay scale" /><Slider x:Name="MouseIconSizeSlider" Minimum="40" Maximum="220" ValueChanged="SliderChanged" /><TextBlock x:Name="OverviewMouseIconSizeValue" Foreground="Gray" />
+                    <TextBlock Margin="0,20,0,0" Text="Quick controls" FontSize="18" FontWeight="SemiBold" />
+                    <CheckBox x:Name="AppEnabledCheck" Margin="0,10,0,0" Content="Enable ClickView" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <CheckBox x:Name="PointerCheck" Margin="0,8,0,0" Content="Show pointer effect" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <CheckBox x:Name="ClicksCheck" Margin="0,8,0,0" Content="Show click effects" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <CheckBox x:Name="KeepLastDisplayCheck" Margin="0,8,0,0" Content="Linger until next event" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,10,0,0" Text="Display linger" /><Slider x:Name="LingerSlider" Minimum="0.2" Maximum="4" ValueChanged="SliderChanged" /><TextBlock x:Name="LingerValue" Foreground="Gray" />
+                    <TextBlock Margin="0,10,0,0" Text="Display window opacity" /><Slider x:Name="DisplayOpacitySlider" Minimum="0" Maximum="1" ValueChanged="SliderChanged" /><TextBlock x:Name="DisplayOpacityValue" Foreground="Gray" />
+                </StackPanel></ScrollViewer>
+            </TabItem>
+            <TabItem Header="Pointer">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Pointer effect" FontSize="18" FontWeight="SemiBold" />
+                    <CheckBox x:Name="PointerPageCheck" Margin="0,14,0,0" Content="Show pointer effect" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Toggle shortcut" /><TextBox x:Name="PointerShortcutBox" TextChanged="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Size" /><Slider x:Name="PointerSizeSlider" Minimum="12" Maximum="200" ValueChanged="SliderChanged" /><TextBlock x:Name="PointerSizeValue" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Pointer color" /><StackPanel Orientation="Horizontal"><TextBox x:Name="PointerColorBox" Width="150" TextChanged="SettingChanged" /><Button Margin="8,0,0,0" Content="Choose color..." Click="PickPointerColor" /></StackPanel>
+                    <TextBlock Margin="0,14,0,0" Text="Opacity" /><Slider x:Name="PointerOpacitySlider" Minimum="0" Maximum="1" ValueChanged="SliderChanged" /><TextBlock x:Name="PointerOpacityValue" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Blur" /><Slider x:Name="PointerBlurSlider" Minimum="0" Maximum="24" ValueChanged="SliderChanged" /><TextBlock x:Name="PointerBlurValue" Foreground="Gray" />
+                    <CheckBox x:Name="PointerMagnificationCheck" Margin="0,14,0,0" Content="Magnify around cursor" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Magnification" /><Slider x:Name="PointerMagnificationSlider" Minimum="1" Maximum="3" ValueChanged="SliderChanged" /><TextBlock x:Name="PointerMagnificationValue" Foreground="Gray" />
+                </StackPanel></ScrollViewer>
+            </TabItem>
+            <TabItem Header="Mouse Clicks">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Mouse clicks" FontSize="18" FontWeight="SemiBold" />
+                    <CheckBox x:Name="ClicksPageCheck" Margin="0,14,0,0" Content="Show click effects" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Toggle shortcut" /><TextBox x:Name="ClickShortcutBox" TextChanged="SettingChanged" />
+                    <TextBlock Margin="0,20,0,0" Text="Display graphic" FontSize="18" FontWeight="SemiBold" />
+                    <TextBlock Margin="0,10,0,0" Text="Mouse icon size" /><Slider x:Name="ClickIconSizeSlider" Minimum="40" Maximum="220" ValueChanged="SliderChanged" /><TextBlock x:Name="ClickIconSizeValue" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Magnification" /><Slider x:Name="ClickMagnificationSlider" Minimum="1" Maximum="3" ValueChanged="SliderChanged" /><TextBlock x:Name="ClickMagnificationValue" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Unpressed button color" /><StackPanel Orientation="Horizontal"><TextBox x:Name="MouseBaseColorBox" Width="150" TextChanged="SettingChanged" /><Button Margin="8,0,0,0" Content="Choose color..." Click="PickMouseColor" /></StackPanel>
+                </StackPanel></ScrollViewer>
+            </TabItem>
+            <TabItem Header="Keyboard">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Keyboard display" FontSize="18" FontWeight="SemiBold" />
+                    <TextBlock Margin="0,10,0,0" Text="Modifier keys and the pressed key are shown as one chord." Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Font size" /><Slider x:Name="FontSizeSlider" Minimum="12" Maximum="200" ValueChanged="SliderChanged" /><TextBlock x:Name="FontSizeValue" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Font" /><ComboBox x:Name="FontCombo" SelectionChanged="FontChanged">
+                        <ComboBoxItem Content="Segoe UI" /><ComboBoxItem Content="Arial" /><ComboBoxItem Content="Consolas" /><ComboBoxItem Content="Georgia" /><ComboBoxItem Content="Trebuchet MS" />
+                    </ComboBox>
+                    <TextBlock Margin="0,20,0,0" Text="Shortcuts" FontSize="18" FontWeight="SemiBold" />
+                    <TextBlock Margin="0,10,0,0" Text="Pointer toggle" /><TextBox x:Name="KeyboardPointerShortcutBox" TextChanged="SettingChanged" />
+                    <TextBlock Margin="0,10,0,0" Text="Click toggle" /><TextBox x:Name="KeyboardClickShortcutBox" TextChanged="SettingChanged" />
+                </StackPanel></ScrollViewer>
+            </TabItem>
+            <TabItem Header="Zoom View">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Zoom view" FontSize="18" FontWeight="SemiBold" />
+                    <CheckBox x:Name="ZoomCheck" Margin="0,14,0,0" Content="Zoom view enabled" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,10,0,0" Text="Toggle the live magnifier with the shortcut. It captures the area beneath the cursor and displays it in a floating zoom window." TextWrapping="Wrap" Foreground="Gray" />
+                    <TextBlock Margin="0,14,0,0" Text="Toggle shortcut" /><TextBox x:Name="ZoomShortcutBox" TextChanged="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Width" /><Slider x:Name="ZoomWidthSlider" Minimum="180" Maximum="720" ValueChanged="SliderChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Height" /><Slider x:Name="ZoomHeightSlider" Minimum="120" Maximum="520" ValueChanged="SliderChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Magnification" /><Slider x:Name="ZoomMagnificationSlider" Minimum="1" Maximum="3" ValueChanged="SliderChanged" /><TextBlock x:Name="ZoomMagnificationValue" Foreground="Gray" />
+                </StackPanel></ScrollViewer>
+            </TabItem>
+            <TabItem Header="Screen Drawing">
+                <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="18">
+                    <TextBlock Text="Screen drawing overlay" FontSize="18" FontWeight="SemiBold" />
+                    <CheckBox x:Name="DrawingCheck" Margin="0,14,0,0" Content="Drawing mode" Checked="SettingChanged" Unchecked="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Drawing shortcut" /><TextBox x:Name="DrawingShortcutBox" TextChanged="SettingChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Stroke color" /><StackPanel Orientation="Horizontal"><TextBox x:Name="DrawingColorBox" Width="150" TextChanged="SettingChanged" /><Button Margin="8,0,0,0" Content="Choose color..." Click="PickDrawingColor" /></StackPanel>
+                    <TextBlock Margin="0,14,0,0" Text="Stroke size" /><Slider x:Name="DrawingSizeSlider" Minimum="1" Maximum="16" ValueChanged="SliderChanged" />
+                    <TextBlock Margin="0,14,0,0" Text="Press the shortcut to begin drawing. Drag with the left mouse button to draw over the screen." TextWrapping="Wrap" Foreground="Gray" />
+                </StackPanel></ScrollViewer>
+            </TabItem>
+        </TabControl>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="Minimize" Padding="16,6" Margin="0,0,8,0" Click="MinimizePreferences" />
+            <Button Content="Quit ClickView" Padding="16,6" Click="QuitClickView" />
+        </StackPanel>
+    </Grid>
+</Window>

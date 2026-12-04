@@ -1,0 +1,25 @@
+name: ClickView
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "13.0"
+targets:
+  ClickView:
+    type: application
+    platform: macOS
+    sources:
+      - path: ClickView
+    resources:
+      - path: ClickView/Assets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.ClickView
+        PRODUCT_NAME: ClickView
+        SWIFT_VERSION: 5.0
+        MACOSX_DEPLOYMENT_TARGET: 13.0
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: ClickView/Info.plist
+        INFOPLIST_KEY_LSUIElement: true
+        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026"
+        INFOPLIST_KEY_NSScreenCaptureUsageDescription: "ClickView needs Screen Recording permission to show a magnified view of the screen beneath the pointer."
+        CODE_SIGN_STYLE: Automatic

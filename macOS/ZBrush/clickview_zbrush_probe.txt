@@ -1,0 +1,34 @@
+[VarDef,CKProbeRunning,0]
+[VarDef,CKProbeEvent,0]
+[VarDef,CKProbeKey,0]
+[VarDef,CKProbeH,0]
+[VarDef,CKProbeV,0]
+
+[IButton,ClickView Event Probe,
+    "Start a small ZBrush event probe. Press keys or click in the canvas; the latest ZScript event and View Keyboard Status value are shown.",
+    [RoutineCall,CKProbeStart]
+]
+
+[RoutineDef,CKProbeStart,
+    [VarSet,CKProbeRunning,1]
+    [RoutineCall,CKProbeLoop]
+]
+
+[RoutineDef,CKProbeHandleEvent,
+    [VarSet,CKProbeKey,[IGet,"Preferences:Utilities:View Keyboard Status"]]
+    [VarSet,CKProbeH,[MouseHPos,1]]
+    [VarSet,CKProbeV,[MouseVPos,1]]
+    [Note,[StrMerge,"ClickView probe  event=",[Var,CKProbeEvent],"  key=",[Var,CKProbeKey],"  mouse=",[Var,CKProbeH],",",[Var,CKProbeV]]]
+]
+
+[RoutineDef,CKProbeLoop,
+    [If,[Var,CKProbeRunning],
+        [Sleep,100,[RoutineCall,CKProbeHandleEvent],255,CKProbeEvent]
+        [RoutineCall,CKProbeLoop]
+    ]
+]
+
+[IButton,Stop ClickView Probe,
+    "Stop the event probe.",
+    [VarSet,CKProbeRunning,0]
+]

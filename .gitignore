@@ -1,0 +1,35 @@
+# macOS / Xcode
+.DS_Store
+DerivedData/
+.build/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+
+# Windows / Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local signing and secrets
+*.p12
+*.pfx
+*.cer
+*.provisioningprofile
+*.mobileprovision
+*.pem
+*.key
+*.p8
+*.crt
+*.der
+*.jks
+*.snk
+secrets/
+.env*
+
+# Local release output
+outputs/
+artifacts/
+work/

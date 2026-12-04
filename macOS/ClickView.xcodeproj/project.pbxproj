@@ -1,0 +1,352 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12F931A8434C47B5181113EF /* InputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6662613E443F61E15ACCA512 /* InputMonitor.swift */; };
+		3219D9CE2D95E1F6F0350172 /* BridgeServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F091ADF757C2CF03C14197 /* BridgeServer.swift */; };
+		9A0FF1C421E07FBFCF3D4E1A /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45CDC12337DC2FCBCF7C71CC /* SettingsStore.swift */; };
+		B33024EC536CF53972B87394 /* OverlayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B61B5706A67B216FF147B985 /* OverlayModel.swift */; };
+		BB3B4BF7B87BDBD26AFC860D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EAE767A9614CD1D31CCAD8 /* ContentView.swift */; };
+		D5EC1C9F691AFC5DA7B9FADB /* mouse_icon_03.svg in Resources */ = {isa = PBXBuildFile; fileRef = 756B919045DD47C65EA673D0 /* mouse_icon_03.svg */; };
+		E3BA451E34BD669A5215D758 /* ClickViewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3257D65C6A1410F366068FA2 /* ClickViewApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		20EAE767A9614CD1D31CCAD8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		324C589762F636470494124B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3257D65C6A1410F366068FA2 /* ClickViewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickViewApp.swift; sourceTree = "<group>"; };
+		45CDC12337DC2FCBCF7C71CC /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		6662613E443F61E15ACCA512 /* InputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputMonitor.swift; sourceTree = "<group>"; };
+		756B919045DD47C65EA673D0 /* mouse_icon_03.svg */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = mouse_icon_03.svg; sourceTree = "<group>"; };
+		B61B5706A67B216FF147B985 /* OverlayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayModel.swift; sourceTree = "<group>"; };
+		D4F091ADF757C2CF03C14197 /* BridgeServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeServer.swift; sourceTree = "<group>"; };
+		D7CDB2051CBA10875469D5F2 /* ClickView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClickView.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		382C4671C87EC26ADB37BBF6 = {
+			isa = PBXGroup;
+			children = (
+				95EF1A3845935D621F28C5CD /* ClickView */,
+				877CEE93DDA4E98340AED65F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		877CEE93DDA4E98340AED65F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D7CDB2051CBA10875469D5F2 /* ClickView.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		95EF1A3845935D621F28C5CD /* ClickView */ = {
+			isa = PBXGroup;
+			children = (
+				D4F091ADF757C2CF03C14197 /* BridgeServer.swift */,
+				3257D65C6A1410F366068FA2 /* ClickViewApp.swift */,
+				20EAE767A9614CD1D31CCAD8 /* ContentView.swift */,
+				324C589762F636470494124B /* Info.plist */,
+				6662613E443F61E15ACCA512 /* InputMonitor.swift */,
+				B61B5706A67B216FF147B985 /* OverlayModel.swift */,
+				45CDC12337DC2FCBCF7C71CC /* SettingsStore.swift */,
+				C088F1CED8B2EF3E0930D1D1 /* Assets */,
+			);
+			path = ClickView;
+			sourceTree = "<group>";
+		};
+		C088F1CED8B2EF3E0930D1D1 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				756B919045DD47C65EA673D0 /* mouse_icon_03.svg */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BE4475665D60B137E5997D1E /* ClickView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7C5CC29E5AAC931F962632C /* Build configuration list for PBXNativeTarget "ClickView" */;
+			buildPhases = (
+				1CCAA18876918FDEDBC5DE02 /* Sources */,
+				DED58FDDDC02082B2A81D4F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClickView;
+			packageProductDependencies = (
+			);
+			productName = ClickView;
+			productReference = D7CDB2051CBA10875469D5F2 /* ClickView.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0077CFA26EA92476D5F65B61 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					BE4475665D60B137E5997D1E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8E046A5EBC59506C671DFA0B /* Build configuration list for PBXProject "ClickView" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 382C4671C87EC26ADB37BBF6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 877CEE93DDA4E98340AED65F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BE4475665D60B137E5997D1E /* ClickView */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DED58FDDDC02082B2A81D4F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5EC1C9F691AFC5DA7B9FADB /* mouse_icon_03.svg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CCAA18876918FDEDBC5DE02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3219D9CE2D95E1F6F0350172 /* BridgeServer.swift in Sources */,
+				E3BA451E34BD669A5215D758 /* ClickViewApp.swift in Sources */,
+				BB3B4BF7B87BDBD26AFC860D /* ContentView.swift in Sources */,
+				12F931A8434C47B5181113EF /* InputMonitor.swift in Sources */,
+				B33024EC536CF53972B87394 /* OverlayModel.swift in Sources */,
+				9A0FF1C421E07FBFCF3D4E1A /* SettingsStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2443A59F9A7DA4B48509FE16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClickView/Info.plist;
+				INFOPLIST_KEY_LSUIElement = NO;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026";
+				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "ClickView needs Screen Recording permission to show a magnified view of the screen beneath the pointer.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClickView;
+				PRODUCT_NAME = ClickView;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		278CF8206EC2C7F39DAF96D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UNVQARGV22;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		31FC51DF4B43048D46270860 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UNVQARGV22;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B2BD67E0BB599F395FEDB5C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClickView/Info.plist;
+				INFOPLIST_KEY_LSUIElement = NO;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026";
+				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "ClickView needs Screen Recording permission to show a magnified view of the screen beneath the pointer.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClickView;
+				PRODUCT_NAME = ClickView;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8E046A5EBC59506C671DFA0B /* Build configuration list for PBXProject "ClickView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				278CF8206EC2C7F39DAF96D4 /* Debug */,
+				31FC51DF4B43048D46270860 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7C5CC29E5AAC931F962632C /* Build configuration list for PBXNativeTarget "ClickView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2443A59F9A7DA4B48509FE16 /* Debug */,
+				B2BD67E0BB599F395FEDB5C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0077CFA26EA92476D5F65B61 /* Project object */;
+}

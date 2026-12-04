@@ -1,0 +1,47 @@
+// ClickView bridge for ZBrush 2022.
+// Version: 2026-11-10 19:31 PST
+// This is the current bridge source. Load this file in the ZScript palette
+// and press Start ClickView Bridge.
+// Right-click forwarding is intentionally not included.
+// Modifier display mapping is performed by ClickView: ZBrush 2022 status
+// 256 is rendered as Shift and status 1024 is rendered as Option.
+
+[VarDef,CKRunning,0]
+[VarDef,CKKey,0]
+[VarDef,CKModifiers,0]
+[VarDef,CKEvent,0]
+
+[IButton,Start ClickView Bridge,
+    "Forward ZBrush 2022 keyboard and left-click events to ClickView.",
+    [VarSet,CKRunning,1]
+    [Sleep,100,[RoutineCall,CKHandleEvent],212,CKEvent]
+]
+
+[IButton,Stop ClickView Bridge,
+    "Stop forwarding events to ClickView.",
+    [VarSet,CKRunning,0]
+]
+
+[RoutineDef,CKSendKey,
+    [ShellExecute,[StrMerge,"/bin/echo 'KEYCODE|",[Var,CKKey],"' | /usr/bin/nc 127.0.0.1 45821"]]
+]
+
+[RoutineDef,CKSendClick,
+    [ShellExecute,[StrMerge,"/bin/echo 'CLICK|left|",[Var,CKModifiers],"' | /usr/bin/nc 127.0.0.1 45821"]]
+]
+
+[RoutineDef,CKSendModifier,
+    [ShellExecute,[StrMerge,"/bin/echo 'MODIFIER|",[Var,CKKey],"' | /usr/bin/nc 127.0.0.1 45821"]]
+]
+
+[RoutineDef,CKHandleEvent,
+    [VarSet,CKKey,[IGet,"Preferences:Utilities:View Keyboard Status"]]
+    [If,[Var,CKEvent]==64,
+        [VarSet,CKModifiers,[Var,CKKey]]
+        [RoutineCall,CKSendModifier]
+    ]
+    [If,[Var,CKEvent]==128,[VarSet,CKModifiers,0]]
+    [If,[Var,CKEvent]==16,[RoutineCall,CKSendKey]]
+    [If,[Var,CKEvent]==4,[RoutineCall,CKSendClick][VarSet,CKModifiers,0]]
+    [If,[Var,CKRunning],[SleepAgain]]
+]
