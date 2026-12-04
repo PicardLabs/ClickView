@@ -86,6 +86,10 @@ Default Windows shortcuts:
 
 Copyright © 2026 Dane Picard. ClickView and the included platform implementations are authored and maintained by Dane Picard.
 
+## AI-assisted development
+
+ClickView was developed with assistance from AI tools for software design, implementation, debugging, documentation, and repository organization. Dane Picard directed the project, reviewed the generated and modified work, and is responsible for the final source code, releases, and distribution decisions.
+
 macOS releases distributed from this repository are signed by Dane Picard. Signing certificates, private keys, provisioning profiles, and other signing secrets are never included in the repository.
 
 ## Distribution
